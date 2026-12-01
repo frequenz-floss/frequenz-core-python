@@ -69,7 +69,7 @@ dev-mkdocs = [
 ]
 dev-mypy = [
   "mypy == 2.4.1",
-  "types-Markdown == 3.10.2.20261007",
+  "types-Markdown == 3.11.3.20261122",
   # For checking the noxfile, docs/ script, and tests
   "frequenz-core[dev-mkdocs,dev-noxfile,dev-pytest]",
 ]

@@ -40,7 +40,3 @@ You can now warn callers when they use a deprecated module constant, type variab
   ```
 
   Callers still get `value` when they use the deprecated name. Set `replacement` to the fully qualified name callers should use instead. Use `since` to record the version for documentation. To customize the warning, pass a `message` template with `{old}` and, if you provide a replacement, `{new}`. Without a replacement, the default warning is `<old> is deprecated.` Give callers a message that tells them what to do next.
-
-## Bug Fixes
-
-<!-- Here goes notable bug fixes that are worth a special mention or explanation -->
